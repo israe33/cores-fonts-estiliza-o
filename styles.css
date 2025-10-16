@@ -1,0 +1,26 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1 { 
+    color: blue;
+}
+
+p { 
+    color: green;
+    font-size: 10px;
+}
+
+a { 
+    text-decoration: none;
+}
+
+a:hover { 
+    text-decoration: underline;
+}
+
+.destaque {
+    color: red;
+    font-weight: bold;
+    text-transform: uppercase;
+}
